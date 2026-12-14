@@ -1,1 +1,4 @@
-window.SECRET_CONFIG = { url: '', key: '' }; // URL do projeto e chave pública anon (JWT), nunca service_role.
+window.SECRET_CONFIG = {
+  url: "https://pjyooaqfbdnapcqyrkyw.supabase.co",
+  key: "sb_publishable_7PkBum0uj6fchx89hA4mVg_cVdogNia"
+};
